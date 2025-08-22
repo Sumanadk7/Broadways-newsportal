@@ -1,0 +1,87 @@
+.top {
+    font-size: larger;
+    background-color: black;
+    color: white;
+    min-height: 40px;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+}
+a{text-decoration: none;color: rgb(192, 185, 173);}
+li {
+    margin: 0;
+    padding: 0;
+    line-height: 1;
+}
+
+.fb, .yt, .mp, .pe, .se {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: rgb(192, 185, 173);
+}
+
+.fb:hover {
+    background-color: rgb(6, 139, 84);
+    color: white;
+}
+
+.fb a:hover {
+    color: white;
+}
+
+.yt a:hover {
+    color: red;
+}
+
+.yt:hover {
+    color: red;
+}
+
+.mp, .pe {
+    border-left: 1px solid rgb(192, 185, 173);
+    align-items: center;
+}
+.mp:hover, .pe:hover {
+    color: white;
+}
+
+.se {
+    background-color: red;
+    color: white;
+}
+
+.gap1 {
+    gap: 5px;
+}
+
+.en {
+    color: rgb(192, 185, 173);
+}
+
+.en:hover {
+    color: white;
+}
+
+.fb svg, .yt svg, .mp svg, .pe svg, .se svg {
+    font-size: 16px;
+}
+.nav{position: sticky;top: 0;}
+.nav a{
+    color: white;
+}
+.nav ul li a:hover{color:black ;transform: scale(1.15);}
+.nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav a.active-category {
+  color: rgb(0, 0, 0);
+  border-radius: 4px;
+}
